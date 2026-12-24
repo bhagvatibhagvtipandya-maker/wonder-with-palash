@@ -1,81 +1,127 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Wonder With Palash | Creative Studio</title>
-<style>
-*{box-sizing:border-box;scroll-behavior:smooth}
-body{margin:0;background:#080808;color:#fff;font-family:Arial,sans-serif}
-header{padding:22px 7%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #333}
-.logo{font-size:21px;font-weight:bold;letter-spacing:2px}
-.gold{color:#d8b36a}
-nav a{color:#ddd;text-decoration:none;margin-left:20px}
-.hero{padding:100px 7%;background:radial-gradient(circle at 80%,#382817,#080808 55%)}
-.hero h1{font-size:65px;line-height:1.1;margin:20px 0}
-.hero p{color:#bbb;font-size:18px;max-width:600px}
-.btn{display:inline-block;background:#d8b36a;color:#111;padding:14px 24px;text-decoration:none;border-radius:5px;font-weight:bold;margin-top:20px}
-section{padding:65px 7%}
-h2{font-size:35px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
-.card{background:#151515;border:1px solid #333;border-radius:9px;padding:25px}
-.card h3{color:#d8b36a}
-.card p{color:#aaa}
-.price{font-size:20px;font-weight:bold}
-.about{background:#111}
-.contact{background:#171717;padding:30px;border-radius:10px}
-footer{padding:25px 7%;border-top:1px solid #333;color:#999}
-@media(max-width:600px){.hero h1{font-size:43px}nav a{margin-left:8px;font-size:12px}header{flex-wrap:wrap}}
-</style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#080808" />
+  <meta name="description" content="Wonder With Palash — premium creative studio for branding, cinematic videos, wedding visuals and AI-powered creative experiences." />
+  <title>Wonder With Palash | Your Vision, Our Creativity</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-<header>
-<div class="logo">WONDER <span class="gold">WITH PALASH</span></div>
-<nav><a href="#services">Services</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
-</header>
+  <div class="cursor-glow" id="cursorGlow"></div>
+  <canvas id="particles" aria-hidden="true"></canvas>
 
-<div class="hero">
-<p class="gold">CREATIVE DIGITAL STUDIO</p>
-<h1>Your Vision,<br><span class="gold">Our Creativity!</span></h1>
-<p>We transform your ideas into stunning digital experiences. Branding, cinematic videos, wedding visuals and creative AI solutions.</p>
-<a class="btn" href="#contact">Let's Create Together</a>
-</div>
+  <header class="header">
+    <a class="brand" href="#home" aria-label="Wonder With Palash home">
+      <span class="brand-mark">W<span>✦</span>P</span>
+      <span class="brand-name">WONDER <i>WITH</i> PALASH</span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
+    <nav id="nav">
+      <a href="#services">Services</a>
+      <a href="#work">Our Work</a>
+      <a href="#about">About</a>
+      <a href="#contact" class="nav-cta">Let’s Talk <span>↗</span></a>
+    </nav>
+  </header>
 
-<section id="services">
-<h2>Our Services</h2>
-<p class="gold">Creative solutions for your brand and special moments.</p>
-<div class="grid">
-<div class="card"><h3>Logo Design</h3><p>Premium brand identity and logo creation.</p><div class="price">₹200</div></div>
-<div class="card"><h3>Graphic Design</h3><p>Eye-catching promotional graphics.</p><div class="price">₹250</div></div>
-<div class="card"><h3>Cinematic Video</h3><p>Professional cinematic video editing.</p><div class="price">₹300</div></div>
-<div class="card"><h3>Wedding Editing</h3><p>Beautiful wedding video edits.</p><div class="price">₹300 / 30 sec</div><div class="price">₹500 / 1 min</div></div>
-<div class="card"><h3>Animated Video</h3><p>Creative motion graphics and animation.</p><div class="price">₹400</div></div>
-<div class="card"><h3>AI Video</h3><p>Creative AI-powered videos.</p><div class="price">₹300</div></div>
-<div class="card"><h3>Wedding AI Card</h3><p>Unique digital wedding invitations.</p><div class="price">₹800</div></div>
-<div class="card"><h3>Wedding AI Website</h3><p>Elegant digital wedding websites.</p><div class="price">₹1500</div></div>
-<div class="card"><h3>Simple Overlay</h3><p>Clean and stylish video overlays.</p><div class="price">₹350</div></div>
-<div class="card"><h3>GIF Overlay</h3><p>Animated GIF overlay design.</p><div class="price">₹500</div></div>
-<div class="card"><h3>Animated Overlay</h3><p>Premium animated overlays.</p><div class="price">₹1100</div></div>
-<div class="card"><h3>Instagram Management</h3><p>Professional Instagram page handling.</p><div class="price">₹20000/month</div></div>
-<div class="card"><h3>YouTube Management</h3><p>Professional YouTube channel handling.</p><div class="price">₹25000/month</div></div>
-</div>
-</section>
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-orb orb-one"></div><div class="hero-orb orb-two"></div>
+      <div class="hero-content reveal">
+        <div class="eyebrow"><span class="live-dot"></span> CREATIVE DIGITAL STUDIO <span class="eyebrow-line"></span></div>
+        <h1>We turn ideas<br>into <span class="gold-text">wonder.</span></h1>
+        <p class="hero-copy">Your vision deserves more than ordinary. We create standout brands, cinematic stories and next-level digital experiences.</p>
+        <div class="hero-actions">
+          <a class="btn btn-gold" href="#contact">Start a Project <span>↗</span></a>
+          <a class="btn btn-ghost" href="#work"><span class="play-icon">▶</span> Explore Our Work</a>
+        </div>
+        <div class="hero-note"><span class="note-line"></span> DESIGN · MOTION · DIGITAL MAGIC</div>
+      </div>
+      <div class="hero-visual reveal delay-2">
+        <div class="visual-frame">
+          <div class="visual-label">CREATIVE / 001</div>
+          <div class="visual-ring ring-a"></div><div class="visual-ring ring-b"></div>
+          <div class="visual-core"><span>W</span><small>CREATE<br>WITHOUT<br>LIMITS</small></div>
+          <div class="visual-streak streak-a"></div><div class="visual-streak streak-b"></div>
+          <div class="visual-bottom"><span>WONDER WITH PALASH</span><span>EST. IN CREATIVITY</span></div>
+        </div>
+        <div class="floating-tag tag-top">✦ Crafted with imagination</div>
+        <div class="floating-tag tag-bottom"><span class="tag-dot"></span> Ideas in motion</div>
+      </div>
+      <div class="scroll-hint"><span></span> SCROLL TO EXPLORE</div>
+    </section>
 
-<section id="about" class="about">
-<h2>About Wonder With Palash</h2>
-<p>We are a creative digital studio passionate about delivering premium visual experiences. From brand identity to cinematic storytelling, we bring your vision to life.</p>
-<p class="gold">Your Vision, Our Creativity!</p>
-</section>
+    <section class="marquee" aria-label="Studio specialties">
+      <div class="marquee-track"><span>BRAND DESIGN ✦</span><span>CINEMATIC STORIES ✦</span><span>AI CREATIVITY ✦</span><span>WEDDING VISUALS ✦</span><span>BRAND DESIGN ✦</span><span>CINEMATIC STORIES ✦</span><span>AI CREATIVITY ✦</span><span>WEDDING VISUALS ✦</span></div>
+    </section>
 
-<section id="contact">
-<h2>Let's Work Together</h2>
-<p>Ready to bring your ideas to life? Contact us today.</p>
-<div class="contact">
-<p>Email: wonderwithpalash@gmail.com</p>
-<p>Instagram: @wonder_with_palash_</p>
-<a class="btn" href="https://wa.me/?text=Hi%20Wonder%20With%20Palash%2C%20I%20want%20to%20enquire%20about%20your%20services" target="_blank">Enquire on WhatsApp</a>
-</div>
-</section>
-<footer>© 2026 Wonder With Palash | Your Vision, Our Creativity!</footer>
+    <section class="section services" id="services">
+      <div class="section-heading reveal">
+        <div><div class="eyebrow">WHAT WE CREATE <span class="eyebrow-line"></span></div><h2>Creative solutions.<br><span class="gold-text">Extraordinary impact.</span></h2></div>
+        <p>From a bold brand identity to unforgettable wedding visuals, we bring your ideas to life with detail, style and imagination.</p>
+      </div>
+      <div class="service-grid">
+        <article class="service-card reveal"><div class="card-top"><span class="service-icon">✳</span><span class="card-number">01 / BRAND</span></div><h3>Logo Design</h3><p>Distinctive identities that make your brand memorable.</p><div class="card-foot"><strong>₹200</strong><a href="#contact" data-service="Logo Design">Enquire ↗</a></div></article>
+        <article class="service-card reveal delay-1"><div class="card-top"><span class="service-icon">▧</span><span class="card-number">02 / DESIGN</span></div><h3>Graphic Design</h3><p>Eye-catching posters, creatives and promotional designs.</p><div class="card-foot"><strong>₹250</strong><a href="#contact" data-service="Graphic Design">Enquire ↗</a></div></article>
+        <article class="service-card reveal delay-2"><div class="card-top"><span class="service-icon">▶</span><span class="card-number">03 / MOTION</span></div><h3>Cinematic Video</h3><p>Dynamic edits, rich storytelling and cinematic polish.</p><div class="card-foot"><strong>₹300</strong><a href="#contact" data-service="Cinematic Video">Enquire ↗</a></div></article>
+        <article class="service-card reveal"><div class="card-top"><span class="service-icon">♡</span><span class="card-number">04 / WEDDING</span></div><h3>Wedding Editing</h3><p>Beautiful, emotional edits for your special moments.</p><div class="card-foot"><strong>₹300 / 30 sec<br>₹500 / 1 min</strong><a href="#contact" data-service="Wedding Editing">Enquire ↗</a></div></article>
+        <article class="service-card reveal delay-1"><div class="card-top"><span class="service-icon">✧</span><span class="card-number">05 / ANIMATION</span></div><h3>Animated Video</h3><p>Motion graphics and animation with a creative edge.</p><div class="card-foot"><strong>₹400</strong><a href="#contact" data-service="Animated Video">Enquire ↗</a></div></article>
+        <article class="service-card reveal delay-2"><div class="card-top"><span class="service-icon">⌘</span><span class="card-number">06 / AI STUDIO</span></div><h3>AI Video</h3><p>Fresh, imaginative AI-powered video concepts.</p><div class="card-foot"><strong>₹300</strong><a href="#contact" data-service="AI Video">Enquire ↗</a></div></article>
+        <article class="service-card reveal"><div class="card-top"><span class="service-icon">✉</span><span class="card-number">07 / INVITATION</span></div><h3>Wedding AI Card</h3><p>Unique digital invitations made to feel magical.</p><div class="card-foot"><strong>₹800</strong><a href="#contact" data-service="Wedding AI Card">Enquire ↗</a></div></article>
+        <article class="service-card reveal delay-1"><div class="card-top"><span class="service-icon">⌂</span><span class="card-number">08 / WEB</span></div><h3>Wedding AI Website</h3><p>An elegant digital space for your wedding story.</p><div class="card-foot"><strong>₹1500</strong><a href="#contact" data-service="Wedding AI Website">Enquire ↗</a></div></article>
+        <article class="service-card reveal delay-2"><div class="card-top"><span class="service-icon">▤</span><span class="card-number">09 / OVERLAY</span></div><h3>Simple Overlay</h3><p>Clean, stylish overlays that elevate your videos.</p><div class="card-foot"><strong>₹350</strong><a href="#contact" data-service="Simple Overlay">Enquire ↗</a></div></article>
+        <article class="service-card reveal"><div class="card-top"><span class="service-icon">GIF</span><span class="card-number">10 / MOTION</span></div><h3>GIF Overlay</h3><p>Animated overlay elements with personality.</p><div class="card-foot"><strong>₹500</strong><a href="#contact" data-service="GIF Overlay">Enquire ↗</a></div></article>
+        <article class="service-card reveal delay-1"><div class="card-top"><span class="service-icon">〰</span><span class="card-number">11 / PREMIUM</span></div><h3>Animated Overlay</h3><p>Premium animated overlays for standout content.</p><div class="card-foot"><strong>₹1100</strong><a href="#contact" data-service="Animated Overlay">Enquire ↗</a></div></article>
+        <article class="service-card reveal delay-2"><div class="card-top"><span class="service-icon">◎</span><span class="card-number">12 / SOCIAL</span></div><h3>Instagram Management</h3><p>Creative content and professional page handling.</p><div class="card-foot"><strong>₹20,000 / month</strong><a href="#contact" data-service="Instagram Management">Enquire ↗</a></div></article>
+        <article class="service-card reveal"><div class="card-top"><span class="service-icon">▷</span><span class="card-number">13 / VIDEO</span></div><h3>YouTube Management</h3><p>Channel support and creative management.</p><div class="card-foot"><strong>₹25,000 / month</strong><a href="#contact" data-service="YouTube Management">Enquire ↗</a></div></article>
+      </div>
+    </section>
+
+    <section class="section work" id="work">
+      <div class="section-heading reveal">
+        <div><div class="eyebrow">THE CREATIVE PLAYGROUND <span class="eyebrow-line"></span></div><h2>Made to be <span class="gold-text">remembered.</span></h2></div>
+        <p>A glimpse into the kind of bold, cinematic and imaginative work we love creating.</p>
+      </div>
+      <div class="portfolio-grid">
+        <article class="portfolio-item portfolio-large reveal"><div class="portfolio-art art-brand"><div class="art-sphere"></div><span class="art-caption">IDENTITY / BRANDING</span><b>MAKE<br>YOUR MARK.</b></div><div class="portfolio-meta"><span>Brand Identity & Design</span><span>01 ↗</span></div></article>
+        <article class="portfolio-item reveal delay-1"><div class="portfolio-art art-film"><div class="film-light"></div><span class="art-caption">MOTION / FILM</span><b>STORIES<br>IN MOTION.</b></div><div class="portfolio-meta"><span>Cinematic Visuals</span><span>02 ↗</span></div></article>
+        <article class="portfolio-item reveal delay-2"><div class="portfolio-art art-wedding"><div class="wedding-glow"></div><span class="art-caption">WEDDING / MOMENTS</span><b>FOREVER,<br>FRAME BY FRAME.</b></div><div class="portfolio-meta"><span>Wedding Creative</span><span>03 ↗</span></div></article>
+      </div>
+      <p class="portfolio-disclaimer">Creative showcase concept visuals. Replace these with your own completed projects as your portfolio grows.</p>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="about-visual reveal"><div class="about-grid"></div><div class="about-symbol">W<span>✦</span>P</div><div class="about-stamp">IDEAS<br>INTO<br>WONDER</div></div>
+      <div class="about-copy reveal delay-1"><div class="eyebrow">A LITTLE ABOUT US <span class="eyebrow-line"></span></div><h2>Creativity is our craft.<br><span class="gold-text">Wonder is our standard.</span></h2><p>Wonder With Palash is a creative digital studio built around one idea: every brand and every special moment deserves to stand out. We combine design, motion and new creative technology to make your vision feel extraordinary.</p><div class="about-points"><span><i>✦</i> Thoughtful design</span><span><i>✦</i> Cinematic storytelling</span><span><i>✦</i> Creative-first approach</span></div><a class="text-link" href="#contact">Let’s create something special <span>↗</span></a></div>
+    </section>
+
+    <section class="section process">
+      <div class="section-heading reveal"><div><div class="eyebrow">HOW WE WORK <span class="eyebrow-line"></span></div><h2>From idea to <span class="gold-text">impact.</span></h2></div><p>A simple, collaborative process that keeps your vision at the centre.</p></div>
+      <div class="process-grid"><div class="process-step reveal"><span>01</span><h3>Discover</h3><p>Tell us your idea, goals and the vibe you want.</p></div><div class="process-step reveal delay-1"><span>02</span><h3>Create</h3><p>We shape the concept into a polished creative piece.</p></div><div class="process-step reveal delay-2"><span>03</span><h3>Refine</h3><p>We review the details and make it feel just right.</p></div><div class="process-step reveal delay-3"><span>04</span><h3>Deliver</h3><p>Your final creative is ready to make an impression.</p></div></div>
+    </section>
+
+    <section class="contact section" id="contact">
+      <div class="contact-panel reveal">
+        <div class="contact-glow"></div>
+        <div class="eyebrow">HAVE A PROJECT IN MIND? <span class="eyebrow-line"></span></div>
+        <h2>Let’s make<br><span class="gold-text">something wonderful.</span></h2>
+        <p>Tell us what you’re imagining. We’ll help turn it into something memorable.</p>
+        <form id="contactForm">
+          <div class="form-row"><label>Your name<input type="text" id="name" placeholder="Name" required></label><label>Service you need<select id="service"><option value="">Choose a service</option><option>Logo Design</option><option>Graphic Design</option><option>Cinematic Video</option><option>Wedding Editing</option><option>Animated Video</option><option>AI Video</option><option>Wedding AI Card</option><option>Wedding AI Website</option><option>Simple Overlay</option><option>GIF Overlay</option><option>Animated Overlay</option><option>Instagram Management</option><option>YouTube Management</option><option>Other / Custom Project</option></select></label></div>
+          <label>Tell us about your project<textarea id="message" rows="4" placeholder="A few details about your idea..." required></textarea></label>
+          <button class="btn btn-gold form-submit" type="submit">Send Enquiry by Email <span>↗</span></button>
+        </form>
+        <div class="contact-direct"><span>Or connect directly</span><a href="https://www.instagram.com/wonder_with_palash_/" target="_blank" rel="noopener">Instagram ↗</a><a href="mailto:wonderwithpalash@gmail.com">Email ↗</a></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><a class="brand" href="#home"><span class="brand-mark">W<span>✦</span>P</span><span class="brand-name">WONDER <i>WITH</i> PALASH</span></a><p>Your Vision, Our Creativity!</p><span class="copyright">© <span id="year"></span> Wonder With Palash. Made with imagination.</span><a class="back-top" href="#home">BACK TO TOP ↑</a></footer>
+  <script src="script.js"></script>
 </body>
 </html>
