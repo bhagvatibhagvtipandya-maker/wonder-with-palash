@@ -1,3 +1,0 @@
-const phone="918955692049";
-function order(service,price){const msg=`Hi Wonder With Palash! I want to order: ${service}. Listed price: ${price}. Please share details and next steps.`;window.open(`https://wa.me/${phone}?text=${encodeURIComponent(msg)}`,"_blank");}
-document.querySelectorAll(".filters button").forEach(btn=>btn.addEventListener("click",()=>{document.querySelectorAll(".filters button").forEach(b=>b.classList.remove("active"));btn.classList.add("active");const f=btn.dataset.filter;document.querySelectorAll(".service-card").forEach(card=>card.style.display=(f==="all"||card.dataset.category===f)?"":"none");}));
